@@ -51,33 +51,34 @@
         </h1>
 
         <p
-          class="hero-subtitle font-body text-grey-4 q-mb-xl q-mx-auto fade-in-up text-h6 text-weight-light leading-relaxed"
+          class="hero-subtitle font-body text-grey-4 q-mb-xl q-mx-auto fade-in-up text-weight-light leading-relaxed"
           style="animation-delay: 0.3s; max-width: 600px"
         >
           A masterclass in tuition management. We've stripped away the noise to provide a pristine,
           intelligent platform for the modern institute.
         </p>
 
-        <div class="flex flex-center q-gutter-md fade-in-up" style="animation-delay: 0.4s">
+        <div
+          class="flex flex-center q-gutter-sm fade-in-up hero-buttons"
+          style="animation-delay: 0.4s"
+        >
           <q-btn
             unelevated
             rounded
             color="white"
             text-color="black"
-            class="q-px-xl q-py-md text-weight-bold letter-spacing-1 hover-scale"
+            class="q-px-lg q-py-sm text-weight-bold letter-spacing-1 hover-scale hero-btn"
             label="Get Started"
             no-caps
-            size="lg"
           />
           <q-btn
             flat
             rounded
             color="white"
-            class="q-px-xl q-py-md text-weight-bold letter-spacing-1 hover-underline"
+            class="q-px-lg q-py-sm text-weight-bold letter-spacing-1 hover-underline hero-btn"
             label="Watch Showreel"
             icon="play_circle"
             no-caps
-            size="lg"
           />
         </div>
       </div>
@@ -94,7 +95,7 @@
     <section id="vision" class="section-padding container">
       <div class="row items-center q-col-gutter-xl">
         <div class="col-12 col-md-6 reveal-item">
-          <h2 class="text-h2 font-heading text-weight-medium q-mb-md">
+          <h2 class="vision-title font-heading text-weight-medium q-mb-md">
             Simplicity is the <br />
             <span class="text-italic text-grey-6">ultimate sophistication.</span>
           </h2>
@@ -154,7 +155,7 @@
           <!-- Large Item -->
           <div class="bento-item large bg-black text-white q-pa-none reveal-item overflow-hidden">
             <div class="row full-height">
-              <div class="col-12 col-md-6 q-pa-xl flex column justify-center">
+              <div class="col-12 col-md-6 q-pa-lg q-pa-md-xl flex column justify-center">
                 <q-icon name="qr_code_scanner" size="4rem" class="q-mb-lg text-grey-4" />
                 <h3 class="text-h4 font-heading q-mb-md">Smart Attendance</h3>
                 <p class="text-grey-5 font-body leading-relaxed">
@@ -244,7 +245,7 @@
     <!-- Marquee Trust Section -->
     <section class="q-py-xl overflow-hidden bg-black text-white">
       <div class="marquee-container">
-        <div class="marquee-content text-h2 font-heading text-weight-thin opacity-20">
+        <div class="marquee-content marquee-text font-heading text-weight-thin opacity-20">
           DESIGNED FOR EXCELLENCE &bull; TRUSTED BY LEADERS &bull; BUILT FOR SCALE &bull; DESIGNED
           FOR EXCELLENCE &bull; TRUSTED BY LEADERS &bull; BUILT FOR SCALE &bull;
         </div>
@@ -264,9 +265,9 @@
 
       <div class="container relative-position z-top text-white">
         <div class="reveal-item">
-          <h2 class="text-h2 font-heading q-mb-lg">Democratizing Education</h2>
+          <h2 class="community-title font-heading q-mb-lg">Democratizing Education</h2>
           <p
-            class="text-h6 text-grey-4 font-body q-mb-xl q-pb-lg"
+            class="community-subtitle text-grey-4 font-body q-mb-xl q-pb-md"
             style="max-width: 700px; margin: 0 auto"
           >
             GHN Tuto is proud to be 100% Free and Open Source. We believe powerful educational tools
@@ -279,11 +280,10 @@
               rounded
               color="white"
               text-color="black"
-              class="q-px-xl q-py-md text-weight-bold letter-spacing-1 hover-scale"
+              class="q-px-lg q-py-sm text-weight-bold letter-spacing-1 hover-scale"
               label="View on GitHub"
               icon="code"
               no-caps
-              size="lg"
               href="https://github.com"
               target="_blank"
             />
@@ -291,11 +291,10 @@
               outline
               rounded
               color="white"
-              class="q-px-xl q-py-md text-weight-bold letter-spacing-1 hover-invert-dark"
+              class="q-px-lg q-py-sm text-weight-bold letter-spacing-1 hover-invert-dark"
               label="Download Now"
               icon="download"
               no-caps
-              size="lg"
             />
           </div>
         </div>
@@ -305,15 +304,15 @@
     <!-- Footer -->
     <footer class="bg-black text-white q-py-xl q-px-md">
       <div class="container">
-        <div class="row justify-between items-end">
+        <div class="row justify-between items-end q-col-gutter-md">
           <div class="col-12 col-md-6">
-            <div class="text-h4 font-heading text-weight-bold q-mb-md">GHN TUTO</div>
+            <div class="text-h5 font-heading text-weight-bold q-mb-md">GHN TUTO</div>
             <div class="text-caption text-grey-6" style="max-width: 300px">
               © 2026 GHN Inc. <br />
               Crafted with precision in monochromatic style.
             </div>
           </div>
-          <div class="col-12 col-md-6 text-right mobile-text-left q-mt-lg">
+          <div class="col-12 col-md-6 footer-links q-mt-md">
             <div class="q-gutter-x-md">
               <a href="#" class="text-grey-5 hover-white no-decoration text-caption"
                 >Privacy Policy</a
@@ -458,6 +457,7 @@ nav {
 /* --- Hero --- */
 .hero-section {
   height: 100vh;
+  min-height: 600px;
   background: black;
 }
 
@@ -469,8 +469,33 @@ nav {
   font-size: 5rem;
   line-height: 0.9;
 
+  @media (max-width: 900px) {
+    font-size: 4rem;
+  }
   @media (max-width: 600px) {
-    font-size: 3.5rem;
+    font-size: 2.8rem;
+  }
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+
+  @media (max-width: 600px) {
+    font-size: 0.95rem;
+  }
+}
+
+.hero-buttons {
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.hero-btn {
+  @media (max-width: 600px) {
+    width: 100%;
+    max-width: 280px;
   }
 }
 
@@ -545,6 +570,10 @@ nav {
     transform: translateY(-5px);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
   }
+
+  @media (max-width: 900px) {
+    min-height: 200px;
+  }
 }
 
 .bento-item.large {
@@ -555,6 +584,18 @@ nav {
   justify-content: space-between;
   position: relative;
   overflow: hidden;
+
+  @media (max-width: 900px) {
+    grid-column: span 1;
+    grid-row: span 1;
+    min-height: 350px;
+  }
+}
+
+.bento-item.tall {
+  @media (max-width: 900px) {
+    min-height: 200px;
+  }
 }
 
 /* --- Reveal Animation --- */
@@ -640,6 +681,54 @@ nav {
 }
 .section-padding {
   padding: 100px 24px;
+
+  @media (max-width: 600px) {
+    padding: 60px 16px;
+  }
+}
+
+/* --- Vision Section --- */
+.vision-title {
+  font-size: 2.8rem;
+
+  @media (max-width: 600px) {
+    font-size: 1.8rem;
+  }
+}
+
+/* --- Community Section --- */
+.community-title {
+  font-size: 2.8rem;
+
+  @media (max-width: 600px) {
+    font-size: 1.8rem;
+  }
+}
+
+.community-subtitle {
+  font-size: 1.15rem;
+
+  @media (max-width: 600px) {
+    font-size: 0.95rem;
+  }
+}
+
+/* --- Marquee --- */
+.marquee-text {
+  font-size: 2.8rem;
+
+  @media (max-width: 600px) {
+    font-size: 1.5rem;
+  }
+}
+
+/* --- Footer --- */
+.footer-links {
+  text-align: right;
+
+  @media (max-width: 900px) {
+    text-align: left;
+  }
 }
 
 .hover-invert {
@@ -673,8 +762,11 @@ nav {
 /* Image Stack */
 .image-stack {
   height: 500px;
+  @media (max-width: 900px) {
+    height: 400px;
+  }
   @media (max-width: 600px) {
-    height: 350px;
+    height: 280px;
   }
 }
 .img-back {
@@ -684,11 +776,22 @@ nav {
   top: 0;
   left: 0;
   z-index: 1;
+
+  @media (max-width: 600px) {
+    width: 85%;
+    height: 85%;
+  }
 }
 .img-front {
   width: 60%;
   height: 60%;
   z-index: 2;
   border: 8px solid white;
+
+  @media (max-width: 600px) {
+    width: 55%;
+    height: 55%;
+    border-width: 4px;
+  }
 }
 </style>
